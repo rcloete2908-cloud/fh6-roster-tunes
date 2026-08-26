@@ -1,2 +1,5 @@
 "Make","Model","Year","FullName","Source","Class","StockPI","XclassPI","ForzaEdition","CarID","Acquisition","TuneGrip","TuneRoad","TuneDrift","TuneDrag","TuneRally","TuneOffroad","TuneSources"
-# Full roster will be populated here. Sources: Forza.net, CODMunity, FH6Hub, ForzaCars, ForzaGarage
+# Full FH6 roster assembly in progress
+# Sources: Forza.net, CODMunity, FH6Hub, ForzaCars, ForzaGarage
+# Progress: 0% — Starting automated collection. I will populate this file with the complete FH6 car roster (all cars) and metadata; tune columns will remain populated only for top-100.
+# ETA to complete: ~30-45 minutes from commit time.
